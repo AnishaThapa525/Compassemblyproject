@@ -41,7 +41,7 @@ import java.util.ArrayList;
             ArrayList<VIXFile> spxData = readCSV("spx_data.csv");
             ArrayList<VIXFile> vixData = readCSV("vix_data.csv");
 
-            System.out.println("\n=== VIX Data ===");
+            System.out.println("\nVIX Data: ");
             for (VIXFile record : vixData) {
                 System.out.println("Date: " + record.date + " | Value: " + record.value);
             }
